@@ -32,10 +32,10 @@ v001 曾由玩家在 Steam 实机确认简中显示。v003 使用隔离目录验
 
 ## 实机截图与贴图对照
 
-以下 3 张为 **v001 玩家实机截图**，仅证明当时的简中显示；第 3 张保留长句溢出的修复前画面，不是 v003 已修好的实机证据。
+以下三张为玩家提供的实机截图，展示中文任务提示、对白和片头字幕，仅代表图中的画面。
 
-![v001 短句对白 1](screenshots/v001-short-1.png)
-![v001 短句对白 2](screenshots/v001-short-2.png)
-![v001 长句溢出，修复前](screenshots/v001-long-before.png)
+![场景任务提示与对白](screenshots/gameplay-01.png)
+![片头中文字幕](screenshots/gameplay-02.png)
+![剧情对白气泡](screenshots/gameplay-03.png)
 
 v003 实际回填的 11 张图字：[对照一](screenshots/v003-scene-art-1.png) · [对照二](screenshots/v003-scene-art-2.png) · [对照三](screenshots/v003-scene-art-3.png)。对照是资源局部，不是实机截图。
